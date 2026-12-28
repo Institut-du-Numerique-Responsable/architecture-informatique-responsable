@@ -5,6 +5,8 @@
   </picture>
 </p>
 
+🇬🇧 [English version](README.en.md)
+
 # Architecture Informatique Responsable : guide et fiches de bonnes pratiques
 
 [![Site : en ligne](https://img.shields.io/badge/site-en%20ligne-007c98?style=flat&logo=materialformkdocs&logoColor=white)](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/)
