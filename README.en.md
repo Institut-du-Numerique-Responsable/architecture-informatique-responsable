@@ -150,7 +150,7 @@ The [Contributors](https://institut-du-numerique-responsable.github.io/architect
 
 ## Licence
 
-The content of the repository (guide, sheets, diagrams) is published under the [Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.fr).
+The content of the repository (guide, sheets, diagrams) is published under the [Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.en).
 
 You may share and adapt it, including for commercial use, under two conditions:
 
