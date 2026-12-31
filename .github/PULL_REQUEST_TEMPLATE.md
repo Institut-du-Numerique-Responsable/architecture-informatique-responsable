@@ -17,5 +17,13 @@
 - [ ] Aucune donnée interne / secret ajouté
 - [ ] (si `validé`) section « Notes de coédition » purgée
 
+## Usage de l'IA
+
+<!-- Outil et modèle avec sa version, rôle, ce que vous avez relu ou testé. Sans IA, écrivez « aucune ». -->
+
+- Outil et modèle :
+- Rôle :
+- Relu ou testé par vous :
+
 ## Reviewers proposés
 <!-- @mentions -->
