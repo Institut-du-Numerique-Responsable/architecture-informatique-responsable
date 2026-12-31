@@ -13,6 +13,8 @@ Vous écrivez du Markdown, et le site se construit seul : vous n'avez ni outil �
 - [Travailler en local avec Git](#travailler-en-local-avec-git)
 - [Contribuer sans Git](#contribuer-sans-git)
 
+> **Double authentification (2FA) obligatoire.** L'INR la demande à tous les membres et collaborateurs de ses dépôts, et la recommande à toute personne qui contribue. Activez-la sur votre compte GitHub : [mode d'emploi](https://docs.github.com/fr/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication).
+
 ## Modifier une fiche dans le navigateur
 
 1. Ouvrez le fichier de la fiche dans [`docs/fiches/`](docs/fiches/), par exemple `C1-eco-conception-services.md`.
