@@ -15,3 +15,6 @@ labels: fiche
 <!-- Gouvernance et stratégie | Mesure et diagnostic | Conception sobre | Infrastructure et matériel | Chaîne de valeur | Déploiement et valorisation -->
 
 ## Sources / références éventuelles
+
+## Usage de l'IA
+<!-- Outil et modèle avec sa version. Sans IA, écrivez « aucune ». -->

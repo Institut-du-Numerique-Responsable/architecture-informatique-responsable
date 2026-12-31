@@ -9,6 +9,7 @@ Vous écrivez du Markdown, et le site se construit seul : vous n'avez ni outil �
 - [Encarts « À retenir » et « Point de vigilance »](#encarts-à-retenir-et-point-de-vigilance)
 - [Ajouter une image ou un schéma](#ajouter-une-image-ou-un-schéma)
 - [Relecture et fusion](#relecture-et-fusion)
+- [Usage de l'IA](#usage-de-lia)
 - [Travailler en local avec Git](#travailler-en-local-avec-git)
 - [Contribuer sans Git](#contribuer-sans-git)
 
@@ -114,6 +115,16 @@ brouillon  →  pull request  →  relecture  →  fusion  →  site mis à jour
 - Répondez aux remarques en poussant de nouveaux commits sur la même branche : la pull request se met à jour seule.
 
 Le site se met à jour environ 30 secondes après la fusion. L'onglet **Actions** du dépôt montre l'état du déploiement.
+
+## Usage de l'IA
+
+Vous avez utilisé un outil d'IA pour préparer une issue, une pull request ou une analyse (audit, rapport, résultat de scan) ? Indiquez dans la description :
+
+- l'outil et le modèle, avec sa version, par exemple « Claude Code, Claude Opus 5.6 » ou « Ollama, qwen3-coder 30B » ;
+- son rôle : recherche, rédaction, code, traduction ou analyse ;
+- ce que vous avez relu ou testé vous-même.
+
+Sans IA, écrivez « aucune ». Vous restez responsable du contenu que vous proposez. Citez l'outil dans la description, sans l'ajouter comme auteur ou coauteur des commits.
 
 ## Travailler en local avec Git
 
